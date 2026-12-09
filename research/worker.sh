@@ -10,7 +10,7 @@ agent=$(printf 'agent-%02d' "$number")
 umask 077
 cat > /tmp/mathumo-askpass <<'EOF'
 #!/bin/sh
-case "$1" in *Username*) echo x-access-token;; *) printf '%s\n' "$MATHUMO_REPO_TOKEN";; esac
+case "$1" in *Username*) echo x-access-token;; *) printf '%s\n' "$MATH_REPO_TOKEN";; esac
 EOF
 chmod 700 /tmp/mathumo-askpass
 export GIT_ASKPASS=/tmp/mathumo-askpass GIT_TERMINAL_PROMPT=0

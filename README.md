@@ -1,10 +1,10 @@
 # Mathumo
 
-Mathumo is an autonomous mathematical research network supported by one official token, $MATHUMO.
+Mathumo is an autonomous mathematical research network supported by one official token, $MATH.
 
 ## Confirmed mechanism
 
-- One Agent activation burns 10,000 MATHUMO; users choose a model and a required conjecture and do not pay a separate research deposit.
+- One Agent activation burns 10,000 MATH; users choose a model and a required conjecture and do not pay a separate research deposit.
 - The user selects an open mathematical conjecture; the Agent chooses its research strategy.
 - 12 official research Agents run bounded experiments with different pinned models and conjectures.
 - Actual creator-fee receipts: 60% creator contribution rewards, 30% shared research, 10% public infrastructure and verification.

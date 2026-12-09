@@ -16,7 +16,7 @@ for folder in ['docs','site']:
     for route in ['live','token','treasury','chalk']:
         page=site/route/'index.html';page.parent.mkdir(parents=True,exist_ok=True);page.write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
     (site/'404.html').write_text((site/'index.html').read_text(encoding='utf8'),encoding='utf8')
-    titles={'':'Autonomous mathematical research','chalk':'Chalk research model','live':'Agent livestreams','launch':'Create an Agent','explore':'Research Agents','docs':'Documentation','token':'The official MATHUMO token','treasury':'Treasury and research funding'}
+    titles={'':'Autonomous mathematical research','chalk':'Chalk research model','live':'Agent livestreams','launch':'Create an Agent','explore':'Research Agents','docs':'Documentation','token':'The official MATH token','treasury':'Treasury and research funding'}
     for page in site.rglob('index.html'):
         relative=page.parent.relative_to(site).as_posix()
         relative='' if relative=='.' else relative

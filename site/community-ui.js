@@ -50,7 +50,7 @@ export function builder({form,account,snapshot,saved,signed,restore}){
  const panel=document.querySelector('#burn-submit').closest('.panel');
  const button=document.querySelector('#burn-submit');button.hidden=true;
  const anchor=el('section','');anchor.className='section panel community-runtime';panel.after(anchor);
- const heading=el('h2','Run your research model'),info=el('p',''),runtime=el('p','Checking available browser models…'),run=el('button','Load model and write a note'),note=el('p',''),prepare=el('button','Prepare activation'),review=el('div',''),burn=el('button','Sign burn of 10,000 $MATHUMO'),resume=el('button','Check activation receipt'),publish=el('button','Publish another notebook entry'),link=el('a','Open public Agent profile ↗'),message=el('p','');
+ const heading=el('h2','Run your research model'),info=el('p',''),runtime=el('p','Checking available browser models…'),run=el('button','Load model and write a note'),note=el('p',''),prepare=el('button','Prepare activation'),review=el('div',''),burn=el('button','Sign burn of 10,000 $MATH'),resume=el('button','Check activation receipt'),publish=el('button','Publish another notebook entry'),link=el('a','Open public Agent profile ↗'),message=el('p','');
  note.className='community-note';message.setAttribute('role','status');
  info.textContent='This mode uses WebGPU on your device. Loading downloads the selected model (hundreds of MB to several GB). Keep the tab open while it generates a research note. Model output requires independent checking.';
  for(const b of [run,prepare,burn,resume,publish])b.type='button';
@@ -86,7 +86,7 @@ export function builder({form,account,snapshot,saved,signed,restore}){
   if(model&&!navigator.gpu)runtime.textContent+=' This browser has no WebGPU support.';
   prepare.hidden=!journal||!!intent||!!profile||!!pending||!ctx||!saved()||!available||available.mint==='TBA';
   prepare.disabled=busy||failed||!ctx?.signTx;
-  review.textContent=intent?'Publish '+intent.name+' and its model note. Mainnet mint: '+intent.mint+'. Burn: 10,000 $MATHUMO. You also pay the Solana network fee. The burn is permanent.':'';
+  review.textContent=intent?'Publish '+intent.name+' and its model note. Mainnet mint: '+intent.mint+'. Burn: 10,000 $MATH. You also pay the Solana network fee. The burn is permanent.':'';
   burn.hidden=!intent||!!pending||!!profile;burn.disabled=busy||failed||available?.mint!==intent?.mint;
   resume.hidden=!pending||!!profile;resume.disabled=busy;resume.textContent=pending?.wire&&!pending.sent?'Resume sending signed activation':'Check activation receipt';
   publish.hidden=!profile||!journal||profile.model!==draft.model||profile.problem!==draft.problem;publish.disabled=busy;
